@@ -80,7 +80,7 @@ Pass a cell-picking function as the first argument:
 ```coffeescript
 users = new Map [...] # user-by-id map
 message['->'] (message) -> 
-  user = users.get message.recepeint.id
+  user = users.get message.recepient_id
   user.message # return a cell or an array of cells here
 ```
 You can also supply a converter passing it as the second argument
